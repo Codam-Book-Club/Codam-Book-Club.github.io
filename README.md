@@ -6,4 +6,5 @@ This is a website for codam book club.
 https://learnvue.co/articles/deploy-vue-to-github-pages
 https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 https://github.com/marketplace/actions/vue-to-github-pages
+https://dev.to/ishmam_abir/publish-a-vuejs-3vite-project-on-github-pages-2a0b
 </p>
