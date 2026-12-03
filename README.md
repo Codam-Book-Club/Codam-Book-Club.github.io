@@ -4,4 +4,6 @@ This is a website for codam book club.
 <h2>References</h2>
 <p>
 https://learnvue.co/articles/deploy-vue-to-github-pages
+https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+
 </p>
